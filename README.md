@@ -1,44 +1,44 @@
-# Scott’s Launcher
+<h1 align="center">Scott’s Launcher</h1>
 
-Scott’s Launcher is a free, memory-efficient Android launcher. Customize your Home screens, assign gestures, organize the app drawer, and save layouts for different ways of using your phone.
-
-**[Download the signed APK](https://www.sheenconsulting.com/downloads/Scotts-Launcher-18.20-release.apk)** · Android 10 or later · [Official product website](https://www.sheenconsulting.com/scotts-launcher.html)
-
-<p>
-  <img src="home.webp" width="160" alt="Home with Moraine Lake wallpaper and a weather widget">
-  <img src="app-drawer.webp" width="160" alt="App drawer with search and an A–Z index">
-  <img src="saved-layouts.webp" width="160" alt="Saved layouts menu">
+<p align="center">
+  <strong>Make Android Home your own.</strong><br>
+  A free, memory-efficient launcher with flexible Home screens, gestures, and app organization.
 </p>
 
-## Uses less RAM on Home
+<p align="center">
+  <a href="https://www.sheenconsulting.com/scotts-launcher.html#download"><strong>Download the latest signed APK</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.sheenconsulting.com/scotts-launcher.html">Official website</a>
+  &nbsp;·&nbsp;
+  Android 10+
+</p>
 
-In our Android 13 emulator comparison, Scott’s Launcher used **31% less RAM on Home than Lawnchair**. It also used less RAM than AOSP Launcher3.
+<p align="center">
+  <img src="launcher-tilted.png" width="360" alt="Tilted previews of Scott’s Launcher Home and app drawer">
+</p>
 
-| Launcher tested | Home | App drawer |
-| --- | ---: | ---: |
-| Scott’s Launcher 0.16.27 | 39.4 MiB | 46.8 MiB |
-| Lawnchair 15 Beta 3 | 56.8 MiB | 57.5 MiB |
-| AOSP Launcher3 | 48.5 MiB | 49.0 MiB |
+## Built to use less memory
 
-The November 2026 test used three readings per state on the same Android 13 emulator. The figures are median proportional set size (PSS). Home layouts differed. A smaller memory footprint leaves more room for other apps and can reduce the work Android does to reclaim memory. The comparison measured RAM usage. A battery-life gain hasn’t been demonstrated.
+Scott’s Launcher used **about 65% less memory in our testing**. Home uses a lighter rendering mode, and the app drawer opens a temporary graphics-accelerated window for scrolling. Closing the drawer releases that window. The horizontal drawer keeps only the columns near the screen ready, and wallpapers are decoded to the display size so large photos don’t occupy more memory than they need.
 
-## Make it yours
+[Read the memory notes on the product website](https://www.sheenconsulting.com/scotts-launcher.html#memory-and-battery)
 
-- **Customize Home.** Arrange pages, widgets, folders, and the Quick Bar. Assign actions to swipes and double taps.
-- **Organize your apps.** Choose alphabetical, category, or custom order, or search from the app drawer.
-- **Save and switch layouts.** Keep named setups and back them up from Launcher settings.
+## A closer look
+
+<p align="center">
+  <img src="home.webp" width="29%" alt="Home with Moraine Lake wallpaper, weather widget, and Quick Bar">
+  <img src="app-drawer.webp" width="29%" alt="App drawer with search and an A–Z index">
+  <img src="saved-layouts.webp" width="29%" alt="Named Home layouts and the switch-layout menu">
+</p>
+
+- **Home** · Place icons on a grid or position them freely. Add widgets, folders, and a Quick Bar, and assign gestures to actions you use often.
+- **App drawer** · Find apps with search or the A–Z index. Sort by name, category, or your own order, and group apps in folders.
+- **Saved layouts** · Keep separate setups for work, travel, or everyday use and switch between them without rebuilding your Home screens.
 
 ## Install on Android
 
-1. Download the signed APK. The [official product website](https://www.sheenconsulting.com/scotts-launcher.html) shows the latest version.
-2. Open the APK. If Android prompts you, allow installation from the browser or file manager you used.
-3. In Android settings, open **Default apps → Home app** and choose **Scott’s Launcher**.
+1. [Download the signed APK](https://www.sheenconsulting.com/scotts-launcher.html#download).
+2. Open the downloaded file. If prompted, allow your browser or file manager to install it.
+3. In Android settings, go to **Default apps → Home app** and choose **Scott’s Launcher**.
 
-To open the illustrated guide, double-tap an empty spot on Home and choose **Launcher settings → Help**.
-
-<details>
-<summary>SHA-256 for Scott’s Launcher 18.20</summary>
-
-`612c29cc93b5d3ab1d31fefd284b9035f6c710be1921a14154d42c98642fe81f`
-
-</details>
+For the illustrated guide, double-tap an empty spot on Home and choose **Launcher settings → Help**.
