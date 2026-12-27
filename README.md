@@ -10,6 +10,8 @@
   &nbsp;·&nbsp;
   <a href="https://www.sheenconsulting.com/scotts-launcher.html">Official website</a>
   &nbsp;·&nbsp;
+  <a href="WHATS-NEW.md">What’s new</a>
+  &nbsp;·&nbsp;
   Android 10+
 </p>
 
