@@ -2,8 +2,9 @@
 
 A selection of highlights from the launcher's history, with the newest changes first. Versions released on the same date are grouped together. Early versions were development or locally distributed builds, not necessarily public website releases.
 
-## 18.22 | December 27, 2026
+## 18.22–18.23 | December 27, 2026
 
+- Added an offline What’s new screen in About.
 - Notification badges now use counts supplied by apps. Counts may still vary by app; when no count is supplied, each active notification counts as one.
 
 ## 18.19–18.21 | December 25, 2026
