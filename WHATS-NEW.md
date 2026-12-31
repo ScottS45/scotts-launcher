@@ -2,6 +2,12 @@
 
 A selection of highlights from the launcher's history, with the newest changes first. Versions released on the same date are grouped together. Early versions were development or locally distributed builds, not necessarily public website releases.
 
+## 18.25 | December 30, 2026
+
+- Added How do I? to Help with 54 searchable questions that expand into step-by-step answers.
+- Added Pin a folder to Page options so you can place a shortcut to Downloads or a folder you choose on Home.
+- Use Launcher settings → Home pages to lock or unlock the whole Home layout. To lock one page, use that page’s Page options.
+
 ## 18.22–18.24 | December 27, 2026
 
 - Folder covers can use a picture from your phone. Set a folder colour that carries from the mini-icon cover to the open folder, with separate opacity controls.
